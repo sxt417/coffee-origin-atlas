@@ -1,0 +1,300 @@
+{
+  "schema_version": 2,
+  "map_hierarchy": [
+    "country",
+    "region"
+  ],
+  "countries": {
+    "China": {
+      "map": "china.geojson",
+      "iso3": "CHN",
+      "aliases": [
+        "中国",
+        "Taiwan",
+        "Taiwan, China",
+        "台湾",
+        "中国台湾"
+      ],
+      "regions": {
+        "Yunnan": {
+          "map": "china-yunnan.geojson",
+          "aliases": [
+            "云南"
+          ],
+          "boundary_kind": "administrative"
+        },
+        "Taiwan": {
+          "map": "china-taiwan.geojson",
+          "aliases": [
+            "Taiwan Province",
+            "Taiwan, China",
+            "台湾",
+            "台湾省",
+            "中国台湾"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Colombia": {
+      "map": "colombia.geojson",
+      "iso3": "COL",
+      "aliases": [
+        "哥伦比亚"
+      ],
+      "regions": {
+        "Huila": {
+          "map": "colombia-huila.geojson",
+          "aliases": [
+            "惠兰"
+          ],
+          "boundary_kind": "administrative"
+        },
+        "Nariño": {
+          "map": "colombia-narino.geojson",
+          "aliases": [
+            "Narino",
+            "纳里尼奥"
+          ],
+          "boundary_kind": "administrative"
+        },
+        "Quindío": {
+          "map": "colombia-quindio.geojson",
+          "aliases": [
+            "Quindio",
+            "金迪奥"
+          ],
+          "boundary_kind": "administrative"
+        },
+        "Antioquia": {
+          "map": "colombia-antioquia.geojson",
+          "aliases": [
+            "安蒂奥基亚"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Brazil": {
+      "map": "brazil.geojson",
+      "iso3": "BRA",
+      "aliases": [
+        "巴西"
+      ],
+      "regions": {
+        "Minas Gerais": {
+          "map": "brazil-minas-gerais.geojson",
+          "aliases": [
+            "米纳斯吉拉斯"
+          ],
+          "boundary_kind": "administrative"
+        },
+        "Espírito Santo": {
+          "map": "brazil-espirito-santo.geojson",
+          "aliases": [
+            "Espirito Santo",
+            "圣埃斯皮里图"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Ethiopia": {
+      "map": "ethiopia.geojson",
+      "iso3": "ETH",
+      "aliases": [
+        "埃塞俄比亚"
+      ],
+      "regions": {
+        "Sidama": {
+          "map": "ethiopia-sidama.geojson",
+          "aliases": [
+            "Sidamo",
+            "西达摩"
+          ],
+          "boundary_kind": "administrative-proxy"
+        },
+        "Guji": {
+          "map": "ethiopia-guji.geojson",
+          "aliases": [
+            "谷吉"
+          ],
+          "boundary_kind": "administrative-proxy"
+        },
+        "Yirgacheffe": {
+          "map": "ethiopia-yirgacheffe.geojson",
+          "aliases": [
+            "Yirgachefe",
+            "耶加雪菲"
+          ],
+          "boundary_kind": "administrative-proxy"
+        }
+      }
+    },
+    "Panama": {
+      "map": "panama.geojson",
+      "iso3": "PAN",
+      "aliases": [
+        "巴拿马"
+      ],
+      "regions": {
+        "Boquete": {
+          "map": "panama-boquete.geojson",
+          "aliases": [
+            "波奎特"
+          ],
+          "boundary_kind": "administrative-proxy"
+        }
+      }
+    },
+    "Kenya": {
+      "map": "kenya.geojson",
+      "iso3": "KEN",
+      "aliases": [
+        "肯尼亚"
+      ],
+      "regions": {
+        "Nyeri": {
+          "map": "kenya-nyeri.geojson",
+          "aliases": [
+            "尼耶里"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Guatemala": {
+      "map": "guatemala.geojson",
+      "iso3": "GTM",
+      "aliases": [
+        "危地马拉"
+      ],
+      "regions": {
+        "Antigua": {
+          "map": "guatemala-antigua.geojson",
+          "aliases": [
+            "Antigua Guatemala",
+            "安提瓜"
+          ],
+          "boundary_kind": "administrative-proxy"
+        }
+      }
+    },
+    "Costa Rica": {
+      "map": "costa-rica.geojson",
+      "iso3": "CRI",
+      "aliases": [
+        "哥斯达黎加"
+      ],
+      "regions": {
+        "Tarrazú": {
+          "map": "costa-rica-tarrazu.geojson",
+          "aliases": [
+            "Tarrazu",
+            "塔拉珠"
+          ],
+          "boundary_kind": "administrative-proxy"
+        }
+      }
+    },
+    "Indonesia": {
+      "map": "indonesia.geojson",
+      "iso3": "IDN",
+      "aliases": [
+        "印尼",
+        "印度尼西亚"
+      ],
+      "regions": {
+        "Gayo": {
+          "map": "indonesia-gayo.geojson",
+          "aliases": [
+            "加约"
+          ],
+          "boundary_kind": "composite-administrative-proxy"
+        }
+      }
+    },
+    "Honduras": {
+      "map": "honduras.geojson",
+      "iso3": "HND",
+      "aliases": [
+        "洪都拉斯"
+      ],
+      "regions": {
+        "Copán": {
+          "map": "honduras-copan.geojson",
+          "aliases": [
+            "Copan",
+            "科潘"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Peru": {
+      "map": "peru.geojson",
+      "iso3": "PER",
+      "aliases": [
+        "秘鲁"
+      ],
+      "regions": {
+        "Cajamarca": {
+          "map": "peru-cajamarca.geojson",
+          "aliases": [
+            "卡哈马卡"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Mexico": {
+      "map": "mexico.geojson",
+      "iso3": "MEX",
+      "aliases": [
+        "墨西哥"
+      ],
+      "regions": {
+        "Chiapas": {
+          "map": "mexico-chiapas.geojson",
+          "aliases": [
+            "恰帕斯"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Rwanda": {
+      "map": "rwanda.geojson",
+      "iso3": "RWA",
+      "aliases": [
+        "卢旺达"
+      ],
+      "regions": {
+        "Western": {
+          "map": "rwanda-western.geojson",
+          "aliases": [
+            "Western Province",
+            "西部省"
+          ],
+          "boundary_kind": "administrative"
+        }
+      }
+    },
+    "Yemen": {
+      "map": "yemen.geojson",
+      "iso3": "YEM",
+      "aliases": [
+        "也门"
+      ],
+      "regions": {
+        "Haraz": {
+          "map": "yemen-haraz.geojson",
+          "aliases": [
+            "哈拉兹"
+          ],
+          "boundary_kind": "administrative-proxy"
+        }
+      }
+    }
+  }
+}

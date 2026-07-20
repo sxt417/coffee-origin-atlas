@@ -1,0 +1,41 @@
+{
+  "English": {
+    "family": "Google Sans Code",
+    "weights": {
+      "400": "GoogleSansCode-Regular.ttf",
+      "500": "GoogleSansCode-Bold.ttf",
+      "600": "GoogleSansCode-Bold.ttf",
+      "700": "GoogleSansCode-Bold.ttf",
+      "800": "GoogleSansCode-Bold.ttf"
+    }
+  },
+  "Chinese": {
+    "family": "方正兰亭黑体",
+    "source_files": {
+      "300": "FZLTCXHJW.TTF",
+      "400": "FZLTHJW.TTF",
+      "500": "FZLTZHJW.TTF",
+      "600": "FZLTZHJW.TTF",
+      "700": "FZLTCHJW.TTF",
+      "800": "FZLTCHJW.TTF"
+    },
+    "weights": {
+      "300": "FZLantingHei-UltraLight.ttf",
+      "400": "FZLantingHei-Regular.ttf",
+      "500": "FZLantingHei-Medium.ttf",
+      "600": "FZLantingHei-Medium.ttf",
+      "700": "FZLantingHei-Bold.ttf",
+      "800": "FZLantingHei-Bold.ttf"
+    },
+    "sha256": {
+      "FZLantingHei-UltraLight.ttf": "3dce06a1d130202a715e28362469bc315cd6aeb9b6119bf70a770de98eb3e29e",
+      "FZLantingHei-Regular.ttf": "e2756366f46aa6dd8924fe75bf5cc33d56f2169c759405a126d4191899916c6e",
+      "FZLantingHei-Medium.ttf": "e0d062316421a461684ac7509e0ccf7812350d70e80bc1d589888058155daab4",
+      "FZLantingHei-Bold.ttf": "3396f2aea601b1c09dc6657328129bd19762c22066518ff6d7a759dac136368c"
+    }
+  },
+  "auxiliary_labels": {
+    "language": "English",
+    "family": "Google Sans Code"
+  }
+}

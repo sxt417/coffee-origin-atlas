@@ -1,0 +1,53 @@
+{
+  "countries": {
+    "China": "中国",
+    "Colombia": "哥伦比亚",
+    "Brazil": "巴西",
+    "Ethiopia": "埃塞俄比亚",
+    "Panama": "巴拿马",
+    "Kenya": "肯尼亚",
+    "Guatemala": "危地马拉",
+    "Costa Rica": "哥斯达黎加",
+    "Indonesia": "印度尼西亚",
+    "Honduras": "洪都拉斯",
+    "Peru": "秘鲁",
+    "Mexico": "墨西哥",
+    "Rwanda": "卢旺达",
+    "Yemen": "也门"
+  },
+  "regions": {
+    "Yunnan": "云南",
+    "Taiwan": "台湾",
+    "Huila": "惠兰",
+    "Nariño": "纳里尼奥",
+    "Quindío": "金迪奥",
+    "Antioquia": "安蒂奥基亚",
+    "Minas Gerais": "米纳斯吉拉斯",
+    "Espírito Santo": "圣埃斯皮里图",
+    "Yirgacheffe": "耶加雪菲",
+    "Guji": "谷吉",
+    "Sidama": "西达摩",
+    "Boquete": "波奎特",
+    "Nyeri": "尼耶里",
+    "Antigua": "安提瓜",
+    "Tarrazú": "塔拉珠",
+    "Gayo": "加约",
+    "Copán": "科潘",
+    "Cajamarca": "卡哈马卡",
+    "Chiapas": "恰帕斯",
+    "Western": "西部省",
+    "Haraz": "哈拉兹"
+  },
+  "process": {
+    "Washed": "水洗",
+    "Natural": "日晒",
+    "Honey": "蜜处理",
+    "Anaerobic": "厌氧处理",
+    "Wet Hulled": "湿刨法"
+  },
+  "roast_level": {
+    "Light Roast": "浅度烘焙",
+    "Medium Roast": "中度烘焙",
+    "Dark Roast": "深度烘焙"
+  }
+}

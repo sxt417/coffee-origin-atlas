@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "china.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHN/ADM0/geoBoundaries-CHN-ADM0.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "colombia.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COL/ADM0/geoBoundaries-COL-ADM0.geojson",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "retrieved_at": "2026-07-20"
+    },
+    "brazil.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRA/ADM0/geoBoundaries-BRA-ADM0.geojson",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "retrieved_at": "2026-07-20"
+    },
+    "ethiopia.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ETH/ADM0/geoBoundaries-ETH-ADM0.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "panama.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PAN/ADM0/geoBoundaries-PAN-ADM0.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "kenya.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KEN/ADM0/geoBoundaries-KEN-ADM0.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "guatemala.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GTM/ADM0/geoBoundaries-GTM-ADM0.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "costa-rica.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CRI/ADM0/geoBoundaries-CRI-ADM0.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "indonesia.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM0/geoBoundaries-IDN-ADM0.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "honduras.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HND/ADM0/geoBoundaries-HND-ADM0.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "peru.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/90a1d52/releaseData/gbOpen/PER/ADM0/geoBoundaries-PER-ADM0.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "mexico.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MEX/ADM0/geoBoundaries-MEX-ADM0.geojson",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "retrieved_at": "2026-07-20"
+    },
+    "rwanda.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RWA/ADM0/geoBoundaries-RWA-ADM0.geojson",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "retrieved_at": "2026-07-20"
+    },
+    "yemen.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM0",
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/YEM/ADM0/geoBoundaries-YEM-ADM0.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "china-yunnan.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Yunnan Province"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHN/ADM1/geoBoundaries-CHN-ADM1.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "china-taiwan.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Taiwan Province"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHN/ADM1/geoBoundaries-CHN-ADM1.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "colombia-huila.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Huila"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "colombia-narino.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Nariño"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "colombia-quindio.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Quindío"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "colombia-antioquia.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Antioquia"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "brazil-minas-gerais.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Minas Gerais"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRA/ADM1/geoBoundaries-BRA-ADM1.geojson",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "retrieved_at": "2026-07-20"
+    },
+    "brazil-espirito-santo.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Espirito Santo"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRA/ADM1/geoBoundaries-BRA-ADM1.geojson",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "retrieved_at": "2026-07-20"
+    },
+    "ethiopia-sidama.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM2",
+      "boundary_kind": "administrative-proxy",
+      "selected_units": [
+        "Sidama"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ETH/ADM2/geoBoundaries-ETH-ADM2.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "ethiopia-guji.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM2",
+      "boundary_kind": "administrative-proxy",
+      "selected_units": [
+        "Guji"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ETH/ADM2/geoBoundaries-ETH-ADM2.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "ethiopia-yirgacheffe.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM3",
+      "boundary_kind": "administrative-proxy",
+      "selected_units": [
+        "Yirgachefe"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ETH/ADM3/geoBoundaries-ETH-ADM3.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "panama-boquete.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM2",
+      "boundary_kind": "administrative-proxy",
+      "selected_units": [
+        "Boquete"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PAN/ADM2/geoBoundaries-PAN-ADM2.geojson",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "retrieved_at": "2026-07-20"
+    },
+    "kenya-nyeri.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Nyeri"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KEN/ADM1/geoBoundaries-KEN-ADM1.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "guatemala-antigua.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM2",
+      "boundary_kind": "administrative-proxy",
+      "selected_units": [
+        "Antigua Guatemala"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GTM/ADM2/geoBoundaries-GTM-ADM2.geojson",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "retrieved_at": "2026-07-20"
+    },
+    "costa-rica-tarrazu.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM2",
+      "boundary_kind": "administrative-proxy",
+      "selected_units": [
+        "Tarrazu"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CRI/ADM2/geoBoundaries-CRI-ADM2.geojson",
+      "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+      "retrieved_at": "2026-07-20"
+    },
+    "indonesia-gayo.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM2",
+      "boundary_kind": "composite-administrative-proxy",
+      "selected_units": [
+        "Aceh Tengah",
+        "Bener Meriah",
+        "Gayo Lues"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2.geojson",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "retrieved_at": "2026-07-20"
+    },
+    "honduras-copan.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Copán"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HND/ADM1/geoBoundaries-HND-ADM1.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "retrieved_at": "2026-07-20"
+    },
+    "peru-cajamarca.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Cajamarca"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/90a1d52/releaseData/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1.geojson",
+      "license": "Public Domain",
+      "retrieved_at": "2026-07-20"
+    },
+    "mexico-chiapas.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Chiapas"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/90a1d52/releaseData/gbOpen/MEX/ADM1/geoBoundaries-MEX-ADM1.geojson",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "retrieved_at": "2026-07-20"
+    },
+    "rwanda-western.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM1",
+      "boundary_kind": "administrative",
+      "selected_units": [
+        "Western Province"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RWA/ADM1/geoBoundaries-RWA-ADM1.geojson",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "retrieved_at": "2026-07-20"
+    },
+    "yemen-haraz.geojson": {
+      "source": "geoBoundaries gbOpen",
+      "boundary_level": "ADM2",
+      "boundary_kind": "administrative-proxy",
+      "selected_units": [
+        "Manakhah"
+      ],
+      "source_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/YEM/ADM2/geoBoundaries-YEM-ADM2.geojson",
+      "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "retrieved_at": "2026-07-20"
+    }
+  }
+}

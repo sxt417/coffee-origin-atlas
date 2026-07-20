@@ -1,0 +1,161 @@
+{
+  "canvas": {
+    "width": 1000,
+    "height": 750,
+    "ratio": "4:3",
+    "background": "#F7F4ED"
+  },
+  "export": {
+    "format": "PNG",
+    "scale": 1.6,
+    "width": 1600,
+    "height": 1200
+  },
+  "font_system": {
+    "English": {"content_family": "Google Sans Code"},
+    "Chinese": {"content_family": "方正兰亭黑体"},
+    "auxiliary_labels": {"language": "English", "family": "Google Sans Code"}
+  },
+  "grid": {
+    "margin": {"top": 50, "right": 50, "bottom": 50, "left": 50},
+    "content_width": 900,
+    "content_height": 650
+  },
+  "color": {
+    "background": "#F7F4ED",
+    "primary_text": "#111111",
+    "secondary_text": "#8C8C8C",
+    "line": "#222222",
+    "map_country": "#999999",
+    "map_region": "#333333"
+  },
+  "divider": {
+    "stroke_width": 2,
+    "horizontal": [
+      {"name": "header_bottom", "y": 250, "x_start": 50, "x_end": 950},
+      {"name": "info_top", "y": 263, "x_start": 50, "x_end": 950},
+      {"name": "info_producer_variety_split", "y": 373, "x_start": 50, "x_end": 650},
+      {"name": "info_variety_altitude_split", "y": 493, "x_start": 50, "x_end": 350},
+      {"name": "info_bottom", "y": 615, "x_start": 50, "x_end": 950},
+      {"name": "footer_top", "y": 630, "x_start": 50, "x_end": 950}
+    ],
+    "vertical": [
+      {"name": "header_icon_split", "x": 650, "y_start": 50, "y_end": 250},
+      {"name": "info_left_split", "x": 350, "y_start": 263, "y_end": 615},
+      {"name": "info_middle_split", "x": 650, "y_start": 263, "y_end": 615},
+      {"name": "footer_icon_split", "x": 650, "y_start": 630, "y_end": 700}
+    ]
+  },
+  "header": {
+    "coffee_name": {
+      "area": {"x": 50, "y": 50, "width": 600, "height": 200},
+      "position": {"x": 80},
+      "width": 500,
+      "max_lines": 2,
+      "font": {"family": "Google Sans Code", "weight": "700", "size": 52, "line_height": 65},
+      "alignment": "left",
+      "vertical_alignment": "center"
+    },
+    "brew_icon": {
+      "position": {"center_x": 800, "center_y": 150},
+      "size": 80
+    }
+  },
+  "information_grid": {
+    "typography": {
+      "label": {"family": "Google Sans Code", "weight": "400", "size": 15, "color": "#8C8C8C", "rotation": 90},
+      "content": {
+        "family": "Google Sans Code",
+        "weight": "400",
+        "size": 20,
+        "line_height": 27,
+        "color": "#111111",
+        "language_overrides": {
+          "Chinese": {"family": "方正兰亭黑体", "weight": "600", "size": 24, "line_height": 32}
+        }
+      }
+    },
+    "producer": {
+      "area": {"x": 50, "y": 263, "width": 300, "height": 110},
+      "label": {"position": {"x": 80}, "vertical_alignment": "center"},
+      "content": {"position": {"x": 120}, "width": 205, "max_lines": 2, "alignment": "left", "vertical_alignment": "center"}
+    },
+    "process": {
+      "area": {"x": 350, "y": 263, "width": 300, "height": 110},
+      "label": {"position": {"x": 380}, "vertical_alignment": "center"},
+      "content": {"position": {"x": 420}, "width": 205, "max_lines": 2, "alignment": "left", "vertical_alignment": "center"}
+    },
+    "variety": {
+      "area": {"x": 50, "y": 373, "width": 300, "height": 120},
+      "label": {"position": {"x": 80}, "vertical_alignment": "center"},
+      "content": {"position": {"x": 120}, "width": 205, "max_lines": 2, "alignment": "left", "vertical_alignment": "center"}
+    },
+    "flavor_notes": {
+      "area": {"x": 350, "y": 373, "width": 300, "height": 242},
+      "label": {"position": {"x": 380}, "vertical_alignment": "center"},
+      "content": {"position": {"x": 420}, "width": 205, "max_lines": 5, "alignment": "left", "vertical_alignment": "center"}
+    },
+    "altitude": {
+      "area": {"x": 50, "y": 493, "width": 300, "height": 122},
+      "label": {"position": {"x": 80}, "vertical_alignment": "center"},
+      "content": {
+        "position": {"x": 120}, "width": 205, "max_lines": 2, "alignment": "left", "vertical_alignment": "center",
+        "language_overrides": {"Chinese": {"weight": "600", "size": 20, "line_height": 27}},
+        "fallback_glyphs": {"–": {"language": "English", "weight": "400"}}
+      }
+    }
+  },
+  "map": {
+    "area": {"x": 650, "y": 263, "width": 300, "height": 352},
+    "plot_area": {"x": 675, "y": 278, "width": 250, "height": 245},
+    "country_layer": {"dot_color": "#999999", "dot_radius": 1, "dot_spacing": 5},
+    "region_layer": {"dot_color": "#333333", "dot_radius": 1, "dot_spacing": 5},
+    "label_group": {
+      "center_x": 800,
+      "bottom_y": 590,
+      "gap": 12,
+      "horizontal_alignment": "center",
+      "vertical_alignment": "bottom",
+      "bottom_reference": "information_grid.altitude"
+    },
+    "country_label": {
+      "font": {"family": "Google Sans Code", "size": 18, "weight": "400"},
+      "color": "#999999",
+      "alignment": "center"
+    },
+    "region_label": {
+      "font": {"family": "Google Sans Code", "size": 28, "weight": "500"},
+      "color": "#111111",
+      "alignment": "center"
+    }
+  },
+  "footer": {
+    "roast_date": {
+      "area": {"x": 50, "y": 630, "width": 600, "height": 70},
+      "position": {"x": 140},
+      "font": {"family": "方正兰亭黑体 Ultra Light", "size": 20, "weight": "300"},
+      "language_overrides": {"Chinese": {"size": 24}},
+      "alignment": "left",
+      "vertical_alignment": "center",
+      "format": "ROAST DATE · YYYY.MM.DD",
+      "language_formats": {"Chinese": "烘焙日期 · YYYY.MM.DD"}
+    },
+    "roast_level": {
+      "area": {"x": 650, "y": 630, "width": 300, "height": 70},
+      "position": {"center_x": 800},
+      "font": {"family": "方正兰亭黑体 Ultra Light", "size": 20, "weight": "300"},
+      "language_overrides": {"Chinese": {"size": 24}},
+      "alignment": "center",
+      "vertical_alignment": "center"
+    }
+  },
+  "text_rules": {
+    "alignment": "left",
+    "letter_spacing": "normal",
+    "line_spacing": "fixed",
+    "auto_resize": false,
+    "overflow_scale": 0.95,
+    "overflow_attempts": 1,
+    "overflow_rule": "If text exceeds area, reduce font size by 5% maximum once. Never change layout."
+  }
+}

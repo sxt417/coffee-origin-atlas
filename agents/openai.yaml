@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coffee Origin Atlas"
+  short_description: "生成固定版式、支持中英文字体规则与产区点阵地图的精品咖啡豆卡"
+  default_prompt: "使用 $coffee-origin-atlas 根据咖啡豆资料生成一张带产区点阵地图的 4:3 精品咖啡豆信息卡。"

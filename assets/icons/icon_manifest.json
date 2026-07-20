@@ -1,0 +1,16 @@
+{
+  "espresso": {
+    "label": "意式",
+    "aliases": ["Espresso", "意式"],
+    "svg": "espresso.svg",
+    "png": "espresso.png",
+    "placement": "header.brew_icon"
+  },
+  "pour_over": {
+    "label": "手冲",
+    "aliases": ["Pour Over", "Pour-Over", "Pour_Over", "Filter", "手冲"],
+    "svg": "pour_over.svg",
+    "png": "pour_over.png",
+    "placement": "header.brew_icon"
+  }
+}
